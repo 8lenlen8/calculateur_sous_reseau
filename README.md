@@ -36,3 +36,7 @@ apprentissage C# et IPv4 via ce petit projet
   - 32 = 2^0 = 1
   - 31 = 2^1 = 2
   - 0 = 2^32 = 4 294 967 296
+ 
+    ## mon shema pour comprendre :
+
+<img width="4080" height="3060" alt="IMG_20261212_201413" src="https://github.com/user-attachments/assets/bfc02582-1336-432e-9223-160f4de6971d" />
