@@ -1,10 +1,15 @@
 # calculateur_sous_reseau
 
+êtat acctuel :
+
+ - accepte que les préfixes de 1 à 30
+ - vérifie pas que chaque octet de l'adresse est entre 0 et 255
+ - si pas la forme "192.168.1.130/26" = rip
+   
 apprentissage C# et IPv4 via ce petit projet
 
-# IPv4
+# IPv4 Leçon
 
-*10/12/2026*
 
 - 32 bits : 4 bloc de 8 bits -> 4 octets
 - 1 octet -> poids :  128  64  32  16  8  4  2  1  ex : 11100000 -> 128 + 64 +32 = 224
@@ -20,19 +25,7 @@ apprentissage C# et IPv4 via ce petit projet
 - et - 2 = adresse réseau + broadcast (réservés)
 
 
-# C#
-
-*10/12/2026*
-
-## résumé :
-- avec un préfixe, vérification de la validité, fonctions calculent :
-  - NombreHotes -> nb machines possibles
-  - Puissance2 -> boucle pour 2^
-  - BitsDansOctet -> bits à 1 dans les 4 octets
-  - ValeurOctet -> passe le nb de bits en vrai valeurs 11111111 -> 255
-
-
-- => masque + nb hôtes pour n'importe quel / sauf /0 /31 et /32
+- masque + nb hôtes pour n'importe quel / sauf /0 /31 et /32
   - 32 = 2^0 = 1
   - 31 = 2^1 = 2
   - 0 = 2^32 = 4 294 967 296
