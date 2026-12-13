@@ -1,3 +1,4 @@
+<img width="4080" height="2321" alt="IMG_20261213_020042" src="https://github.com/user-attachments/assets/078172b8-c445-4cc0-a59a-ce9faf2a1286" />
 # calculateur_sous_reseau
 
 apprentissage C# et IPv4 via ce petit projet
@@ -38,6 +39,6 @@ apprentissage C# et IPv4 via ce petit projet
   - 0 = 2^32 = 4 294 967 296
  
 ## mon shema pour comprendre :
+<img width="4080" height="2321" alt="IMG_20261213_020042" src="https://github.com/user-attachments/assets/3b594cf1-11ee-4900-a792-91c9b50f836c" />
 
-<img width="3761" height="2308" alt="IMG_20261213_015842" src="https://github.com/user-attachments/assets/8ebcaadc-2544-4035-9523-a45f3a4688b8" />
 
