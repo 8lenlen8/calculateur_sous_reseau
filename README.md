@@ -1,4 +1,3 @@
-<img width="4080" height="2321" alt="IMG_20261213_020042" src="https://github.com/user-attachments/assets/078172b8-c445-4cc0-a59a-ce9faf2a1286" />
 # calculateur_sous_reseau
 
 apprentissage C# et IPv4 via ce petit projet
