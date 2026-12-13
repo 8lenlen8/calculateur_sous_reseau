@@ -39,4 +39,5 @@ apprentissage C# et IPv4 via ce petit projet
  
 ## mon shema pour comprendre :
 
-<img width="4080" height="3060" alt="IMG_20261212_201413" src="https://github.com/user-attachments/assets/bfc02582-1336-432e-9223-160f4de6971d" />
+<img width="3761" height="2308" alt="IMG_20261213_015842" src="https://github.com/user-attachments/assets/8ebcaadc-2544-4035-9523-a45f3a4688b8" />
+
